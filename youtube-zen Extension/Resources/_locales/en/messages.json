@@ -1,10 +1,10 @@
 {
     "extension_name": {
-        "message": "youtube-zen Extension",
+        "message": "youtube-zen",
         "description": "The display name for the extension."
     },
     "extension_description": {
-        "message": "This is youtube-zen Extension. You should tell us what your extension does here.",
-        "description": "Description of what the extension does."
+        "message": "Hide Shorts shelves, the Shorts sidebar link, and the watch-page sidebar.",
+        "description": "The extension description."
     }
 }

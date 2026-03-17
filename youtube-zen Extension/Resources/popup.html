@@ -6,6 +6,16 @@
     <script type="module" src="popup.js"></script>
 </head>
 <body>
-    <strong>Hello World!</strong>
+    <main class="popup">
+        <p class="eyebrow">youtube-zen</p>
+        <h1>Filter YouTube</h1>
+        <label class="toggle-row" for="shorts-filter-toggle">
+            <span class="toggle-copy">
+                Remove Shorts shelves, the Shorts sidebar link, and the video sidebar.
+            </span>
+            <input id="shorts-filter-toggle" type="checkbox" role="switch">
+        </label>
+        <p class="status" id="toggle-status">Loading…</p>
+    </main>
 </body>
 </html>
