@@ -4,7 +4,7 @@
         "description": "The display name for the extension."
     },
     "extension_description": {
-        "message": "Hide Shorts shelves, the Shorts sidebar link, and the watch-page sidebar.",
+        "message": "Hide Shorts shelves, the Shorts sidebar link, and watch-page recommendations.",
         "description": "The extension description."
     }
 }

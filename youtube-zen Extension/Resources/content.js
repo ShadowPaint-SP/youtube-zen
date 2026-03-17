@@ -13,6 +13,7 @@
     const shortsShelfSelector = "ytd-rich-shelf-renderer[is-shorts]";
     const shortsSectionSelector = "ytd-rich-section-renderer";
     const watchSidebarSelector = "#secondary.style-scope.ytd-watch-flexy";
+    const watchRelatedSelector = "#related.style-scope.ytd-watch-flexy";
     const guideShortsSelector = "a#endpoint.yt-simple-endpoint.style-scope.ytd-guide-entry-renderer[title='Shorts']";
     const guideEntrySelector = "ytd-guide-entry-renderer";
     const miniGuideShortsSelector = "a#endpoint.yt-simple-endpoint.style-scope.ytd-mini-guide-entry-renderer[href='/shorts/'][title='Shorts']";
@@ -31,7 +32,13 @@
         {
             selector: watchSidebarSelector,
             getTarget(element) {
-                return window.location.pathname === "/watch" ? element : null;
+                return getWatchPageTarget(element);
+            }
+        },
+        {
+            selector: watchRelatedSelector,
+            getTarget(element) {
+                return getWatchPageTarget(element);
             }
         },
         {
@@ -50,6 +57,10 @@
 
     function isElement(node) {
         return node instanceof Element;
+    }
+
+    function getWatchPageTarget(element) {
+        return window.location.pathname === "/watch" ? element : null;
     }
 
     function ensureHiddenStyle() {
